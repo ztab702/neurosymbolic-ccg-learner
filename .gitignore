@@ -1,0 +1,11 @@
+experiments/
+__pycache__/
+*.pyc
+joint-epoch-one-batch-one-bert-classifier-learner-annotations-dist-map/
+joint-supertagger/
+sequential-supertagger/
+venv/
+.venv/
+*.log
+per_item_results.csv
+.DS_Store
